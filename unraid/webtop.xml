@@ -160,8 +160,11 @@
         This image is unprotected by default __**do not**__ expose it to the internet.
         Please read https://github.com/linuxserver/docker-webtop#security for more information.
     </Requires>
-    <Date>2026-11-16</Date>
+    <Date>2026-12-01</Date>
     <Changes>
+### 2026-12-01
+- Fix Chromium desktop entries dropping launch arguments. Pass saved language to KDE Wayland sessions.
+
 ### 2026-11-16
 - Announce transition of latest tag to alpine-xfce.
 
