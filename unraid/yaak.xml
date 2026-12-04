@@ -24,8 +24,11 @@
         This image is unprotected by default __**do not**__ expose it to the internet.
         Please read https://github.com/linuxserver/docker-yaak#security for more information.
     </Requires>
-    <Date>2026-04-20</Date>
+    <Date>2026-12-04</Date>
     <Changes>
+### 2026-12-04
+- Changes for Selkies 2.3.0 and built in window manager.
+
 ### 2026-04-20
 - Rebase to resolute.
 
