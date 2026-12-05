@@ -16,7 +16,7 @@
     <ReadMe>https://github.com/linuxserver/docker-webtop#readme</ReadMe>
     <Branch>
         <Tag>latest</Tag>
-        <TagDescription>Transition to alpine-xfce please!</TagDescription>
+        <TagDescription>Selkies Ubuntu</TagDescription>
     </Branch>
     <Branch>
         <Tag>alpine-i3</Tag>
@@ -160,8 +160,11 @@
         This image is unprotected by default __**do not**__ expose it to the internet.
         Please read https://github.com/linuxserver/docker-webtop#security for more information.
     </Requires>
-    <Date>2026-12-01</Date>
+    <Date>2026-12-04</Date>
     <Changes>
+### 2026-12-04
+- Rebase latest to Ubuntu with Selkies 2.3.0, previous image is alpine-xfce.
+
 ### 2026-12-01
 - Fix Chromium desktop entries dropping launch arguments. Pass saved language to KDE Wayland sessions.
 
