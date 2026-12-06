@@ -24,8 +24,11 @@
         This image is unprotected by default __**do not**__ expose it to the internet.
         Please read https://github.com/linuxserver/docker-lollypop#security for more information.
     </Requires>
-    <Date>2026-06-10</Date>
+    <Date>2026-12-05</Date>
     <Changes>
+### 2026-12-05
+- Rebase to Alpine 3.25.
+
 ### 2026-06-10
 - Make Wayland default disable with PIXELFLUX_WAYLAND=false, rebase to Alpine 3.24.
 
