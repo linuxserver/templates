@@ -12,6 +12,7 @@
     <Privileged>false</Privileged>
     <Support>https://github.com/linuxserver/docker-htpcmanager/issues/new/choose</Support>
     <Shell>bash</Shell>
+    <Deprecated>true</Deprecated>
     <GitHub>https://github.com/linuxserver/docker-htpcmanager#application-setup</GitHub>
     <ReadMe>https://github.com/linuxserver/docker-htpcmanager#readme</ReadMe>
     <Project>https://github.com/HTPC-Manager/HTPC-Manager</Project>
@@ -19,8 +20,11 @@
     <WebUI>http://[IP]:[PORT:8085]</WebUI>
     <TemplateURL>https://raw.githubusercontent.com/linuxserver/templates/main/unraid/htpcmanager.xml</TemplateURL>
     <Icon>https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/htpcmanager-logo.png</Icon>
-    <Date>2024-06-27</Date>
+    <Date>2026-12-06</Date>
     <Changes>
+### 2026-12-06
+- Deprecate.
+
 ### 2024-06-27
 - Rebase to Alpine 3.20.
 
