@@ -12,6 +12,7 @@
     <Privileged>false</Privileged>
     <Support>https://github.com/linuxserver/docker-grocy/issues/new/choose</Support>
     <Shell>bash</Shell>
+    <Deprecated>true</Deprecated>
     <GitHub>https://github.com/linuxserver/docker-grocy#application-setup</GitHub>
     <ReadMe>https://github.com/linuxserver/docker-grocy#readme</ReadMe>
     <Project>https://github.com/grocy/grocy</Project>
@@ -23,8 +24,11 @@ For more information on grocy visit their website and check it out: https://groc
     <WebUI>http://[IP]:[PORT:80]</WebUI>
     <TemplateURL>https://raw.githubusercontent.com/linuxserver/templates/main/unraid/grocy.xml</TemplateURL>
     <Icon>https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/grocy-logo.png</Icon>
-    <Date>2026-10-21</Date>
+    <Date>2026-12-19</Date>
     <Changes>
+### 2026-12-19
+- Deprecate image due to lack of upstream support outside of stable debian versions.
+
 ### 2026-10-21
 - Rebase to Alpine 3.24.
 
