@@ -19,8 +19,11 @@
     <WebUI>http://[IP]:[PORT:80]</WebUI>
     <TemplateURL>https://raw.githubusercontent.com/linuxserver/templates/main/unraid/lychee.xml</TemplateURL>
     <Icon>https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/lychee-logo.png</Icon>
-    <Date>2026-07-05</Date>
+    <Date>2026-12-26</Date>
     <Changes>
+### 2026-12-26
+- Add c2patool for C2PA(https://contentauthenticity.org/how-it-works) validation.
+
 ### 2026-07-05
 - Rebase to Alpine 3.24.
 
