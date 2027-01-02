@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!-- DO NOT CHANGE THIS FILE MANUALLY, IT IS AUTOMATICALLY GENERATED -->
+<!-- GENERATED FROM https://github.com/linuxserver/docker-emuserver/blob/main/readme-vars.yml -->
+<Container version="2">
+    <Name>emuserver</Name>
+    <Repository>lscr.io/linuxserver/emuserver</Repository>
+    <Registry>https://github.com/orgs/linuxserver/packages/container/package/emuserver</Registry>
+    <DonateText>Donations</DonateText>
+    <DonateLink>https://www.linuxserver.io/donate</DonateLink>
+    <DonateImg>https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/donate.png</DonateImg>
+    <Network>bridge</Network>
+    <Privileged>false</Privileged>
+    <Support>https://github.com/linuxserver/docker-emuserver/issues/new/choose</Support>
+    <Shell>bash</Shell>
+    <GitHub>https://github.com/linuxserver/docker-emuserver#application-setup</GitHub>
+    <ReadMe>https://github.com/linuxserver/docker-emuserver#readme</ReadMe>
+    <Project>https://emuforge.org/server/</Project>
+    <Overview>Emuserver(https://emuforge.org/server/) is a self-hosted home for your own game library. It displays your games with artwork and metadata in any modern web browser, plays them directly in the browser, streams them from the server with hardware-accelerated video encoding and co-op rooms, streams discs to web and native clients, and syncs saves across devices alongside the native emuforge(https://emuforge.org/) app.</Overview>
+    <WebUI>https://[IP]:[PORT:8443]</WebUI>
+    <TemplateURL>https://raw.githubusercontent.com/linuxserver/templates/main/unraid/emuserver.xml</TemplateURL>
+    <Icon>https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/emuserver-logo.png</Icon>
+    <Date>2027-01-01</Date>
+    <Changes>
+### 2027-01-01
+- Initial release.
+
+    </Changes>
+    <Config Name="WebUI" Target="8443" Default="8443" Mode="tcp" Description="Web interface and app connection over HTTPS." Type="Port" Display="always" Required="true" Mask="false"/>
+    <Config Name="Port: 8443" Target="8443" Default="8443" Mode="udp" Description="Optional QUIC/HTTP/3 UDP port for WebTransport streaming when `EMUSERVER_WEBTRANSPORT=true`." Type="Port" Display="always" Required="false" Mask="false"/>
+    <Config Name="Appdata" Target="/config" Default="" Mode="rw" Description="Persistent storage for settings, users, saves, metadata, SSL certificates, and downloaded cores." Type="Path" Display="advanced" Required="true" Mask="false"/>
+    <Config Name="Path: /roms" Target="/roms" Default="" Mode="ro" Description="Your game library organized by system folder (read-only)." Type="Path" Display="always" Required="true" Mask="false"/>
+    <Config Name="EMUSERVER_PUBLIC_URL" Target="EMUSERVER_PUBLIC_URL" Default="" Description="Public URL used for device keys, QR codes, and invite links, for example `https://games.example.com`." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="EMUSERVER_WEBTRANSPORT" Target="EMUSERVER_WEBTRANSPORT" Default="false" Description="Set to `true` to enable QUIC/HTTP/3 WebTransport UDP streaming on port `8443/udp`." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="CLOUDFLARED_TOKEN" Target="CLOUDFLARED_TOKEN" Default="" Description="Token of a Cloudflare Tunnel to serve the web app through." Type="Variable" Display="always" Required="false" Mask="true"/>
+    <Config Name="TAILSCALE_AUTHKEY" Target="TAILSCALE_AUTHKEY" Default="" Description="Auth key to join a tailnet with, only needed on the first start." Type="Variable" Display="always" Required="false" Mask="true"/>
+    <Config Name="TAILSCALE_HOSTNAME" Target="TAILSCALE_HOSTNAME" Default="emuserver" Description="Name of this server on the tailnet." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="TAILSCALE_FUNNEL" Target="TAILSCALE_FUNNEL" Default="false" Description="Set to `true` to serve the web app to the internet instead of the tailnet alone." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="TAILSCALE_ENABLED" Target="TAILSCALE_ENABLED" Default="" Description="Set to `false` to keep Tailscale off after a login, or `true` to log in interactively." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="TAILSCALE_USERSPACE" Target="TAILSCALE_USERSPACE" Default="true" Description="Set to `false` to use kernel networking, which needs `--device=/dev/net/tun` and `--cap-add=NET_ADMIN`." Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="PUID" Target="PUID" Default="99" Description="Container Variable: PUID" Type="Variable" Display="advanced" Required="true" Mask="false"/>
+    <Config Name="PGID" Target="PGID" Default="100" Description="Container Variable: PGID" Type="Variable" Display="advanced" Required="true" Mask="false"/>
+    <Config Name="UMASK" Target="UMASK" Default="022" Description="Container Variable: UMASK" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="/dev/dri" Default="/dev/dri" Description="Intel or AMD GPU render devices for hardware-accelerated game streaming." Type="Device" Display="always" Required="false" Mask="false"/>
+</Container>
